@@ -25,6 +25,7 @@ namespace Teshevle.World.Roads
         [SerializeField, Min(0.01f)] private float _uvMetersPerRepeat = 8f;
         [SerializeField] private float _surfaceOffset = 0.025f;
         [SerializeField] private bool _generateMeshColliders;
+        [SerializeField] private bool _buildOnStart = true;
 
         private WorldOrigin _worldOrigin;
         private Material _fallbackRoadMaterial;
@@ -32,6 +33,14 @@ namespace Teshevle.World.Roads
         private void Awake()
         {
             CacheWorldOrigin();
+        }
+
+        private void Start()
+        {
+            if (_buildOnStart && _roadNetworkJson != null)
+            {
+                BuildRoadNetwork();
+            }
         }
 
         [ContextMenu("Build road network from JSON")]
