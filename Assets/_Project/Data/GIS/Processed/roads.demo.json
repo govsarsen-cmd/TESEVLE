@@ -1,0 +1,19 @@
+{
+  "crs": "EPSG:32635",
+  "originEasting": 400000.0,
+  "originNorthing": 5900000.0,
+  "roads": [
+    {
+      "id": "demo-road-001",
+      "name": "DEMO ONLY - NOT TESHEVLE GEOMETRY",
+      "highway": "residential",
+      "widthMeters": 5.0,
+      "points": [
+        { "easting": 400000.0, "northing": 5900000.0 },
+        { "easting": 400020.0, "northing": 5900000.0 },
+        { "easting": 400035.0, "northing": 5900010.0 },
+        { "easting": 400050.0, "northing": 5900028.0 }
+      ]
+    }
+  ]
+}
